@@ -1,7 +1,7 @@
 TLDR:
 
 - Support default null return value is hard on older dotnet in the face of reference vs value types
-- Does it matter if `Value` here returns some other default than `null` for value types?
+- Does it matter if `Value` here returns some other default than `null` for value types when `Done` is also available?
 
 This fails on `Value`:
 
